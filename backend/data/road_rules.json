@@ -1,0 +1,108 @@
+
+[
+  {
+    "id": "ROAD001",
+    "topic": "road_cross_section",
+    "title": "Road Cross Section Overview",
+    "content": "A road cross section describes the arrangement of road components across the width of a road. It may include carriageway, lanes, shoulders, median and side elements. This demo supports a simplified road configuration.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD002",
+    "topic": "number_of_lanes",
+    "title": "Number of Lanes",
+    "content": "The number of lanes represents the count of traffic lanes in the road cross section. The SetupPilot demo allows integer values from 1 to 6.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD003",
+    "topic": "carriageway_width",
+    "title": "Carriageway Width",
+    "content": "Carriageway width represents the total width allocated to vehicle traffic lanes. The SetupPilot demo accepts values between 3 and 24 metres.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD004",
+    "topic": "shoulder_width",
+    "title": "Shoulder Width",
+    "content": "Road shoulders are provided along the sides of the carriageway. Left and right shoulder widths must be captured separately. The demo accepts values from 0 to 5 metres.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD005",
+    "topic": "road_type",
+    "title": "Road Type",
+    "content": "The SetupPilot demo supports two road surface categories: Flexible and Rigid. The road type must be one of these supported values.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD006",
+    "topic": "missing_parameters",
+    "title": "Missing Parameters",
+    "content": "When a required engineering parameter is not mentioned, the application must ask the user for clarification. It must not invent or silently assume missing dimensions.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD007",
+    "topic": "xml_configuration",
+    "title": "XML Configuration",
+    "content": "The XML configuration file stores structured road parameters using predefined XML elements. Element names must follow the application's configuration template.",
+    "source": "SetupPilot XML Specification"
+  },
+  {
+    "id": "ROAD008",
+    "topic": "validation",
+    "title": "Parameter Validation",
+    "content": "All required parameters must be present and their values must have correct data types. Numerical values must be within the demo's permitted ranges.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD009",
+    "topic": "lanes_and_width",
+    "title": "Lane and Carriageway Relationship",
+    "content": "The number of lanes and total carriageway width are separate parameters. The application must not assume a lane width by dividing the total width unless the user or configuration rules explicitly permit that calculation.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD010",
+    "topic": "xml_safety",
+    "title": "Safe XML Generation",
+    "content": "The application should generate XML using a deterministic XML library. User input must be inserted as element text rather than concatenated into raw XML strings.",
+    "source": "SetupPilot XML Specification"
+  },
+  {
+    "id": "ROAD011",
+    "topic": "rigid_pavement",
+    "title": "Rigid Pavement",
+    "content": "Rigid is one of the supported road types in this demo. The application records this value as the road type but does not calculate pavement thickness or structural design.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD012",
+    "topic": "flexible_pavement",
+    "title": "Flexible Pavement",
+    "content": "Flexible is one of the supported road types in this demo. The application records this value as the road type but does not calculate pavement thickness or structural design.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD013",
+    "topic": "units",
+    "title": "Engineering Units",
+    "content": "All road widths in the SetupPilot demo must be expressed in metres. Values expressed in centimetres or millimetres must be converted explicitly before validation.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD014",
+    "topic": "clarification",
+    "title": "Clarification Workflow",
+    "content": "If project name, road type, lane count, carriageway width, left shoulder or right shoulder is missing, the application should return a list of missing fields and ask the user to provide them.",
+    "source": "SetupPilot Demo Engineering Guide"
+  },
+  {
+    "id": "ROAD015",
+    "topic": "configuration_review",
+    "title": "Configuration Review",
+    "content": "Generated configurations should be reviewed before being used in engineering software. XML syntax validation alone does not prove that a configuration is technically correct or safe for construction.",
+    "source": "SetupPilot Demo Engineering Guide"
+  }
+]

@@ -1,0 +1,98 @@
+
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Environment and Secrets
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# ChromaDB / Vector Database
+# =========================
+
+backend/chroma_db/
+chroma_db/
+
+# =========================
+# Generated Files
+# =========================
+
+backend/generated/
+generated/
+*.xml
+
+# =========================
+# Frontend / Node
+# =========================
+
+node_modules/
+frontend/node_modules/
+
+dist/
+frontend/dist/
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Operating System
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+
+# =========================
+# Testing
+# =========================
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Local model files
+# =========================
+
+*.gguf
+*.safetensors
+models/
